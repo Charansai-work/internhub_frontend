@@ -2,7 +2,7 @@ import axios from 'axios'
 
 // ✅ Base API (Vite proxy)
 const API = axios.create({
-  baseURL: 'https://internship-backend.onrender.com/api',
+  baseURL: 'https://internhub-backend-2.onrender.com',
   headers: {
     'Content-Type': 'application/json',
   },
